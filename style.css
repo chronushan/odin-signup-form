@@ -373,7 +373,7 @@ body > div {
 	justify-content: space-between;
 	align-items: center;
 	color: white;
-	background-image: url(/images/Background\ Image.jpg);
+	background-image: url(./images/Background\ Image.jpg);
 	background-repeat: no-repeat;
 	background-size: cover;
 	width: 35%;
