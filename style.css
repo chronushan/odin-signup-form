@@ -357,4 +357,135 @@ template {
 
 body {
 	display: flex;
+	height: 100vh;
+	background-color: #414d37;
 }
+
+body > div {
+	display: flex;
+	margin: 0 15%;
+	background-color: white;
+}
+
+.left-side {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: center;
+	color: white;
+	background-image: url(/images/Background\ Image.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+	width: 35%;
+}
+
+.logo {
+	height: 8rem;
+}
+
+h1 {
+	font-family: norseBold;
+}
+
+.left-side a {
+	color: white;
+}
+
+.left-side div {
+	display: flex;
+	background-color: rgba(0, 0, 0, 0.441);
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	margin-top: 25vh;
+	gap: 2rem;
+	font-size: 2rem;
+}
+
+.left-side p {
+	font-size: 0.8rem;
+}
+
+.right-side {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 4rem;
+	font-size: 1.2rem;
+	font-weight: bold;
+	flex-wrap: wrap;
+}
+
+.right-side p {
+	padding: 0 2rem;
+}
+
+form {
+	padding: 1.2rem 2rem;
+	display: flex;
+	flex-direction: column;
+	box-shadow: 0 3px 5px grey;
+	gap: 1rem;
+}
+form > p {
+	margin: 0;
+}
+
+button {
+	background-color: #596d48;
+	color: white;
+	font-weight: bold;
+	width: fit-content;
+	padding: 10px 30px;
+	border-radius: 5px;
+	border: none;
+	margin: 0 2rem;
+}
+
+input {
+	border-color: #e5e7eb;
+	border-style: solid;
+	border-radius: 5px;
+	width: 30ch;
+}
+
+input:invalid {
+	border-color: red;
+}
+
+input:focus {
+	border-color: blue;
+	box-shadow: 10px;
+}
+
+label {
+	font-size: 0.7rem;
+}
+
+form > div {
+	display: flex;
+	gap: 2rem;
+}
+
+form > div > div {
+	display: flex;
+	flex-direction: column;
+}
+
+.right-side > p:last-child {
+	font-size: smaller;
+	font-weight: lighter;
+}
+
+.right-side a {
+	color: #596d48;
+	text-decoration: none;
+}
+
+.right-side form p {
+	padding: 0;
+}
+
+/* .right-side > div:first-child {
+	width: 60%;
+} */
